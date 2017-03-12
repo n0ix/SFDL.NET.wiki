@@ -1,7 +1,5 @@
 SFDL Container are written in XML with **UTF-8** Encoding.
 
-## Legacy SFDL Container Example (aka SFDL v2 Container)
-
 ### With Filelist
 
 ```xml
