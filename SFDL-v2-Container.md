@@ -1,5 +1,4 @@
-## General
-A SFDL Container is a simple XML Document with **UTF-8** Encoding.
+SFDL Container are written in XML with **UTF-8** Encoding.
 
 ## Legacy SFDL Container Example (aka SFDL v2 Container)
 
