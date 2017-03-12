@@ -108,3 +108,11 @@ In case you use BulkFolder Mode the SFDL Loader automatically retrieve all Files
   <MaxDownloadThreads>3</MaxDownloadThreads>
 </SFDLFile>
 ```
+
+### Encryption
+
+Each XML tag is encryptet not the whole Document.
+
+- Encryption is AES-128 Bit
+- AES Key is the Password as MD5Hash
+- The encryptet Data gets Base64 Encoded.
