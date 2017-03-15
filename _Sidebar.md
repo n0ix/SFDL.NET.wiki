@@ -1,1 +1,1 @@
-[HOME](xup.in)
+[HOME](home)
