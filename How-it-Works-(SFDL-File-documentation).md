@@ -1,6 +1,14 @@
-SFDL Container are written in XML with **UTF-8** Encoding.
+# SFDL Container (Legacy) Documentation
+All SFDL Container are written in XML with **UTF-8** Encoding.
+A container can contain either one or more packages, and the mode can be set differently for each package.
 
-### With Filelist
+The following section below describes the:
+- SFDL Container Fileformat 
+- SFDL Container Encryption
+ 
+
+
+### SFDL Container with 2 Packages in Filelist Mode:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -68,9 +76,9 @@ SFDL Container are written in XML with **UTF-8** Encoding.
 ```
 
 
-### Without Filelist (BulkFolderMode)
+### SFDL Container with 1 Package in Bulkfolder Mode:
 
-In case you use BulkFolder Mode the SFDL Loader automatically retrieve all Files (also Files in Subfolders) in the specified Folder.
+In case a SFDL Container is in BulkFolder Mode, the SFDL Loader v3 automatically retrieves all Files in the specified Folder and Subfolders. 
 
 ```xml
 <?xml version="1.0"?>
@@ -109,10 +117,14 @@ In case you use BulkFolder Mode the SFDL Loader automatically retrieve all Files
 </SFDLFile>
 ```
 
-### Encryption
+### SFDL Container Encryption:
 
-Each XML tag is encryptet not the whole Document.
+The encryption works as follows, all XML tags in the SFDL container are individually encrypted, therefore it is needed to decrypt each XML tag individually. Following this Process to decrypt:
+
+1. Decode the encrypted XML tag with the base64 method 
+2. then calculate the AES Key by generating a MD5Hash of the specified password
+3. An AES 128 Bit decrypt function delivers then the decrypted XML Tag.
 
 - Encryption is AES-128 Bit
-- AES Key is the Password as MD5Hash
-- The encryptet Data gets Base64 Encoded.
+- AES key is the password as MD5 Hash
+- The encrypted data gets Base64 encoded.
