@@ -2,10 +2,19 @@
 
 SFDL.NET is a Simple FTP Download Manager written in VB.NET
 
-### System Requirements
+### System Requirements:
 
 - Windows 7 or higher
 - .NET Framework 4.5.2 or higher
+
+### Features:
+
+- Can download multiple SFDL Container at the same time
+- Can generate after each download a speedreport with (download time, download speed and bytes downloaded)
+- Can extract archiv files automatically after download
+- can watch videostreams while download "Instant Video"
+- can limit the maximal download speed
+- can exit and shutdown the computer after download
 
 ### Quicklinks:
 
