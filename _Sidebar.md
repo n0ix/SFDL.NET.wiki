@@ -1,2 +1,3 @@
-[HOME](home)
-[Getting Started](Getting-Started)
+- [HOME](home)
+- [Getting Started](Getting-Started)
+ * How it works
